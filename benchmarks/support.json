@@ -1,0 +1,120 @@
+{
+  "PHercParis4": {
+    "reference": {
+      "files": 645,
+      "vertices": 3006208,
+      "after_densification": 3025378,
+      "samples": 208340,
+      "within_100um": 1152
+    },
+    "all": {
+      "windows": 18940,
+      "runs": 3354,
+      "patches": 881,
+      "center_cells": {
+        "min": 5405,
+        "max": 5562,
+        "at_origin": 5405
+      }
+    },
+    "clear_of_lines": {
+      "windows": 16844,
+      "runs": 3171,
+      "patches": 875,
+      "center_cells": {
+        "min": 4946,
+        "max": 5066,
+        "at_origin": 4946
+      }
+    },
+    "model": {
+      "crossings": 22706484,
+      "inside": {
+        "windows": 9823,
+        "runs": 1734,
+        "patches": 486,
+        "center_cells": {
+          "min": 2829,
+          "max": 2966,
+          "at_origin": 2829
+        }
+      },
+      "within_100um_inside": 37911,
+      "clear_of_crossings_inside": {
+        "windows": 216,
+        "runs": 82,
+        "patches": 32,
+        "center_cells": {
+          "min": 120,
+          "max": 131,
+          "at_origin": 125
+        }
+      },
+      "clear_of_both_inside": {
+        "windows": 216,
+        "runs": 82,
+        "patches": 32,
+        "center_cells": {
+          "min": 120,
+          "max": 131,
+          "at_origin": 125
+        }
+      }
+    },
+    "clear": {
+      "windows": 8660,
+      "runs": 1660,
+      "patches": 476,
+      "center_cells": {
+        "min": 2592,
+        "max": 2642,
+        "at_origin": 2592
+      }
+    },
+    "selections": 1252,
+    "selection_length_mm": 3228.0,
+    "points": 23409
+  },
+  "PHerc0332": {
+    "reference": {
+      "files": 266,
+      "vertices": 775554,
+      "after_densification": 842993,
+      "samples": 16588,
+      "within_100um": 640
+    },
+    "all": {
+      "windows": 1508,
+      "runs": 341,
+      "patches": 96,
+      "center_cells": {
+        "min": 572,
+        "max": 614,
+        "at_origin": 588
+      }
+    },
+    "clear_of_lines": {
+      "windows": 1012,
+      "runs": 271,
+      "patches": 93,
+      "center_cells": {
+        "min": 440,
+        "max": 461,
+        "at_origin": 451
+      }
+    },
+    "clear": {
+      "windows": 1012,
+      "runs": 271,
+      "patches": 93,
+      "center_cells": {
+        "min": 440,
+        "max": 461,
+        "at_origin": 451
+      }
+    },
+    "selections": 226,
+    "selection_length_mm": 412.0,
+    "points": 3081
+  }
+}

@@ -1,0 +1,356 @@
+[
+  {
+    "name": "train-00000-of-00059.parquet",
+    "size": 247426410,
+    "sha256": "7511a8bd41c1e9b26e80473b643cb51c326a699823afa3b03afcd3abced34f9d",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00000-of-00059.parquet"
+  },
+  {
+    "name": "train-00001-of-00059.parquet",
+    "size": 251758391,
+    "sha256": "375d1a5c97f58acb947a1ef8633f90d237be9a681ac23a50a65500464636a349",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00001-of-00059.parquet"
+  },
+  {
+    "name": "train-00002-of-00059.parquet",
+    "size": 249179257,
+    "sha256": "47ba74ad55f6ba39e4d70f46e8130f816d6631d414b9f94b9885b3ebe48a5368",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00002-of-00059.parquet"
+  },
+  {
+    "name": "train-00003-of-00059.parquet",
+    "size": 250249010,
+    "sha256": "5acfeab09e58e72e6ddd733b1f6cc1dc5a66c0866b9380046ea46112c0cebc7b",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00003-of-00059.parquet"
+  },
+  {
+    "name": "train-00004-of-00059.parquet",
+    "size": 248176460,
+    "sha256": "99e8eb87f07767700a039827f351fa64842077d3fb4d023fc30abd87dc5a7289",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00004-of-00059.parquet"
+  },
+  {
+    "name": "train-00005-of-00059.parquet",
+    "size": 249821976,
+    "sha256": "cf48eb4f310222859b4b884d73513063956b0f7c6d64814d364b56bdf935d8ed",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00005-of-00059.parquet"
+  },
+  {
+    "name": "train-00006-of-00059.parquet",
+    "size": 248711773,
+    "sha256": "015f3c59537cc7c27ec3e0fb4366988f9f335e21e953a40ab03e9e65cd64152c",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00006-of-00059.parquet"
+  },
+  {
+    "name": "train-00007-of-00059.parquet",
+    "size": 246506774,
+    "sha256": "bd84339f2b6539f35fe6209341d44d90ff894395d2fe3f07f77efb09d5f55fd5",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00007-of-00059.parquet"
+  },
+  {
+    "name": "train-00008-of-00059.parquet",
+    "size": 245285089,
+    "sha256": "8395428f73d05a04ba8a9d98b9deb05cccbcecd3b4c533b0060c962cce63a278",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00008-of-00059.parquet"
+  },
+  {
+    "name": "train-00009-of-00059.parquet",
+    "size": 245855188,
+    "sha256": "878d1d8fb1f086f1f377eeb68858887a06d3453ccc0d5e84cad9be0bbea726ce",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00009-of-00059.parquet"
+  },
+  {
+    "name": "train-00010-of-00059.parquet",
+    "size": 247255456,
+    "sha256": "fb99fa6f0728ac4a4b0376a82446757785fef564a137dc009cb4396bbc1c7637",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00010-of-00059.parquet"
+  },
+  {
+    "name": "train-00011-of-00059.parquet",
+    "size": 252040257,
+    "sha256": "c9ec9a5dcb8e4b855f4c8f76e3fa143e1ad42a7d26cffd6819e89b50e56886e2",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00011-of-00059.parquet"
+  },
+  {
+    "name": "train-00012-of-00059.parquet",
+    "size": 247675512,
+    "sha256": "2cdf669c64594c2325c8c201b2ab0224c3b884e234aac3a6a53fd4db6ee65100",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00012-of-00059.parquet"
+  },
+  {
+    "name": "train-00013-of-00059.parquet",
+    "size": 248328761,
+    "sha256": "369e4e7dfd688a4f2f0519c90b71662e6f4f3fd76299c336190baed95286652c",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00013-of-00059.parquet"
+  },
+  {
+    "name": "train-00014-of-00059.parquet",
+    "size": 246665691,
+    "sha256": "fd73dfe62aa0b9047814c5f20a2a54400c187470f7a764e6b9412105ffe91eb0",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00014-of-00059.parquet"
+  },
+  {
+    "name": "train-00015-of-00059.parquet",
+    "size": 252041269,
+    "sha256": "1e98baeb4f823b1ce0e743deafccd910ce52534ca6a3860ff2d2879f6dc2da2e",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00015-of-00059.parquet"
+  },
+  {
+    "name": "train-00016-of-00059.parquet",
+    "size": 252853616,
+    "sha256": "b7973b23af14398e2bc775d1a187944abaab3c2343a5cd4635ff81460a332abd",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00016-of-00059.parquet"
+  },
+  {
+    "name": "train-00017-of-00059.parquet",
+    "size": 256837457,
+    "sha256": "1aa859c8000d3275a2893a76b8e7c35fde093f41264c8510f1a542494594a5e2",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00017-of-00059.parquet"
+  },
+  {
+    "name": "train-00018-of-00059.parquet",
+    "size": 277579859,
+    "sha256": "c25071d245ce93a40fa6c189416a212d315340bdec0ee075f913e3e159bce592",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00018-of-00059.parquet"
+  },
+  {
+    "name": "train-00019-of-00059.parquet",
+    "size": 277986730,
+    "sha256": "255eb26655c46b9a984534940d8cce97917b50af9dbc0e81f83debdb3a1f02a8",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00019-of-00059.parquet"
+  },
+  {
+    "name": "train-00020-of-00059.parquet",
+    "size": 276454774,
+    "sha256": "197a0f8c4ad894a1a9eebd4bd3a05a2b7db81f27796ee8356d22a96652d83306",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00020-of-00059.parquet"
+  },
+  {
+    "name": "train-00021-of-00059.parquet",
+    "size": 271350947,
+    "sha256": "ab4a39ec2004ce27b6e08b31451976729e4ea9990792326f6c3c5a65267932f7",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00021-of-00059.parquet"
+  },
+  {
+    "name": "train-00022-of-00059.parquet",
+    "size": 270085746,
+    "sha256": "4cc07ff5a878a6bad05c6ee77338093ae2ed3de38fb4c174c09099625f31e0d5",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00022-of-00059.parquet"
+  },
+  {
+    "name": "train-00023-of-00059.parquet",
+    "size": 270896607,
+    "sha256": "55f0a1e5c684a12c50a4a4d5de4e0114fe752aee85db6105d528afb7bc169d43",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00023-of-00059.parquet"
+  },
+  {
+    "name": "train-00024-of-00059.parquet",
+    "size": 270810737,
+    "sha256": "3f39dc4d01136a9fbebea38b4f4c1a7a30a655cb107736217224b01ee380b820",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00024-of-00059.parquet"
+  },
+  {
+    "name": "train-00025-of-00059.parquet",
+    "size": 270280467,
+    "sha256": "b333562c12d9cf3fed8005dc50ed1bddc509757a66aaa3f6351f6b1c9da70f14",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00025-of-00059.parquet"
+  },
+  {
+    "name": "train-00026-of-00059.parquet",
+    "size": 270836775,
+    "sha256": "6ab8f8f9ce4424de8713df5b56cdb06b400dedbcf1d8665cf46a78e879fb8a69",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00026-of-00059.parquet"
+  },
+  {
+    "name": "train-00027-of-00059.parquet",
+    "size": 270087155,
+    "sha256": "ac250eb3c10591c17239b2a92f811767492a466eccc73f0544f206d3667bc212",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00027-of-00059.parquet"
+  },
+  {
+    "name": "train-00028-of-00059.parquet",
+    "size": 268187100,
+    "sha256": "ec237848771243409797f2f97163ca0316ed204442529fcb1899163ea83b05ce",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00028-of-00059.parquet"
+  },
+  {
+    "name": "train-00029-of-00059.parquet",
+    "size": 254499044,
+    "sha256": "73bd84b01366eae8772fae52a89cdbec2895d04cbaed90d0883a9470a234cc54",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00029-of-00059.parquet"
+  },
+  {
+    "name": "train-00030-of-00059.parquet",
+    "size": 248123997,
+    "sha256": "757e97f73014b56188fc89dbbddc723ea10fcb87e0cc74c3e19726b83364cb3f",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00030-of-00059.parquet"
+  },
+  {
+    "name": "train-00031-of-00059.parquet",
+    "size": 249950739,
+    "sha256": "355bb985988904211f86083a0897c886d394aba2d07db0cd16788b1fd0a81981",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00031-of-00059.parquet"
+  },
+  {
+    "name": "train-00032-of-00059.parquet",
+    "size": 245720671,
+    "sha256": "0be308694fbdfda5ee8ebc4f7d32ebb34bc794b07e507486302b52144810de1e",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00032-of-00059.parquet"
+  },
+  {
+    "name": "train-00033-of-00059.parquet",
+    "size": 247161342,
+    "sha256": "eb1a941e2c15bff7fc1a7120dbb983e97e5e9b18c0d7e5bb67574792bd497e81",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00033-of-00059.parquet"
+  },
+  {
+    "name": "train-00034-of-00059.parquet",
+    "size": 247500612,
+    "sha256": "fb07d340a683c074fb4450ef748cdf4c7080d8b92a9dad3122b8ea8c4c3f4882",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00034-of-00059.parquet"
+  },
+  {
+    "name": "train-00035-of-00059.parquet",
+    "size": 245848443,
+    "sha256": "a529aff289e38d2901d3117669f2bcec7f0e4e60241b84427f078dd79ae90e5b",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00035-of-00059.parquet"
+  },
+  {
+    "name": "train-00036-of-00059.parquet",
+    "size": 246550476,
+    "sha256": "745ecc95bd3e70bf432894691bbe17308162fc64a80a22fd0d5d75c7c8aaf1d3",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00036-of-00059.parquet"
+  },
+  {
+    "name": "train-00037-of-00059.parquet",
+    "size": 245514383,
+    "sha256": "f245f9ee16456e068511549fb604a1d684e32a2dbfbfe7fb3fa74744805b4be4",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00037-of-00059.parquet"
+  },
+  {
+    "name": "train-00038-of-00059.parquet",
+    "size": 243067357,
+    "sha256": "d62785b6f0bcf37386fd328db4a1f7486aa676ff62f726ea4d7a0c4bfce27b66",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00038-of-00059.parquet"
+  },
+  {
+    "name": "train-00039-of-00059.parquet",
+    "size": 250891261,
+    "sha256": "250c16c496511a8477a9deeb72a32430a0587367d35533e0e0321b09b84eaea4",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00039-of-00059.parquet"
+  },
+  {
+    "name": "train-00040-of-00059.parquet",
+    "size": 270428027,
+    "sha256": "273c446e8b0976df91d2941062609d35cf3b273e2d7cf995f9121013f0e7aab4",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00040-of-00059.parquet"
+  },
+  {
+    "name": "train-00041-of-00059.parquet",
+    "size": 276913819,
+    "sha256": "2a0da34e4be3907bb7523df81e33d916ac415c8e64991f1eedc644ac95050a27",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00041-of-00059.parquet"
+  },
+  {
+    "name": "train-00042-of-00059.parquet",
+    "size": 273390102,
+    "sha256": "d1cafe18c8817cefca793d9ce4a5b960949c1823f3acc9846286e4cef8327709",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00042-of-00059.parquet"
+  },
+  {
+    "name": "train-00043-of-00059.parquet",
+    "size": 272796232,
+    "sha256": "ae777218d52a5f31736ef693560991d189df1e812c8289e2ad69a5f5a8e6ab5e",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00043-of-00059.parquet"
+  },
+  {
+    "name": "train-00044-of-00059.parquet",
+    "size": 271390961,
+    "sha256": "4280bbb955d05957758c863505ae2ead66d48769670e3b9a1a776b44213ba5c7",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00044-of-00059.parquet"
+  },
+  {
+    "name": "train-00045-of-00059.parquet",
+    "size": 271933004,
+    "sha256": "fdbd4e5060ab0f46594fbddbd8f19e6120f5f61263dccff94b2348f834557868",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00045-of-00059.parquet"
+  },
+  {
+    "name": "train-00046-of-00059.parquet",
+    "size": 271366374,
+    "sha256": "0b378c6eae91196e88ccdafc01fb3e42fd8584d34e41e7d7b33f52d9d242f8e5",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00046-of-00059.parquet"
+  },
+  {
+    "name": "train-00047-of-00059.parquet",
+    "size": 271081415,
+    "sha256": "7f21f76ba979cc44daf81eb9990f679ef8e16a4ab7813d509efd5ab8ad66da3b",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00047-of-00059.parquet"
+  },
+  {
+    "name": "train-00048-of-00059.parquet",
+    "size": 271340385,
+    "sha256": "47e71f687eba34f79cf2b18850ad4ddb159df658ae45916b8cc3981dd654047a",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00048-of-00059.parquet"
+  },
+  {
+    "name": "train-00049-of-00059.parquet",
+    "size": 270327703,
+    "sha256": "037289a83e773e86494781de0a572d1d52f31f4546fb16349e8d5262abf0bdb2",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00049-of-00059.parquet"
+  },
+  {
+    "name": "train-00050-of-00059.parquet",
+    "size": 270262502,
+    "sha256": "a5615d6fa26311174d47543fe926d974806a051998123ca6437ccc8575b34d23",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00050-of-00059.parquet"
+  },
+  {
+    "name": "train-00051-of-00059.parquet",
+    "size": 273269130,
+    "sha256": "c4bec2358cefacf8da5fe88be7a33b751a6c44bb39f6a6daad4fedf9a63f1d8f",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00051-of-00059.parquet"
+  },
+  {
+    "name": "train-00052-of-00059.parquet",
+    "size": 254141366,
+    "sha256": "01041b254b82a733f02504da81475404742658ba7b9167ad602574dd42ee8eb6",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00052-of-00059.parquet"
+  },
+  {
+    "name": "train-00053-of-00059.parquet",
+    "size": 244202606,
+    "sha256": "7ea8239560426a7d8f8d9ee5da1990d5b4381b7add2cc338a4395f7e47da32b4",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00053-of-00059.parquet"
+  },
+  {
+    "name": "train-00054-of-00059.parquet",
+    "size": 244157728,
+    "sha256": "84f0106d82d15245745aba64342eac804ecb4a75a3b5152a06a7a2a96062da40",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00054-of-00059.parquet"
+  },
+  {
+    "name": "train-00055-of-00059.parquet",
+    "size": 247229336,
+    "sha256": "14a006302e8dad6a85e413cd442caa6960f2bf4c1326928bcfc57af0384371a6",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00055-of-00059.parquet"
+  },
+  {
+    "name": "train-00056-of-00059.parquet",
+    "size": 248085690,
+    "sha256": "5ac6c54a9449eb0d3a1aa5fec00db46010cb5218bf42b92e01824016cc4e67cf",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00056-of-00059.parquet"
+  },
+  {
+    "name": "train-00057-of-00059.parquet",
+    "size": 244887889,
+    "sha256": "1e18fc82212d24eb2bf9e45a6a8724d05a437af02daaaf8cd4090387a02aa8c5",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00057-of-00059.parquet"
+  },
+  {
+    "name": "train-00058-of-00059.parquet",
+    "size": 52588789,
+    "sha256": "9e517a1f653000c92042341a67fafc66d4abc462fa650309b0e4b68567054ef0",
+    "url": "https://huggingface.co/datasets/Qualzz20/ATLAS-30K/resolve/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed/surfaces/train-00058-of-00059.parquet"
+  }
+]

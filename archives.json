@@ -1,0 +1,187 @@
+{
+  "PHerc0125": {
+    "name": "Spanloom-1.0.0-PHerc0125.zip",
+    "bytes": 17733818,
+    "sha256": "c0dcd8b261666f1b470764a4547e4dd7ba00fe0faf51464b4f5d1be49f49a91e"
+  },
+  "PHerc0139": {
+    "name": "Spanloom-1.0.0-PHerc0139.zip",
+    "bytes": 40235610,
+    "sha256": "92137f1b017860188646169d57883f466416efe4517b5afe78ab6953f09a6afc"
+  },
+  "PHerc0172": {
+    "name": "Spanloom-1.0.0-PHerc0172.zip",
+    "bytes": 5706527,
+    "sha256": "788a763b3a8796ff76bc56ed130fd162b44cdd2858455ed111aa04a361177a44"
+  },
+  "PHerc0175A": {
+    "name": "Spanloom-1.0.0-PHerc0175A.zip",
+    "bytes": 28343202,
+    "sha256": "5ea318dcf019482f3b1ff9ce5005c555b81712e6be397ace1e6c22b4f138d782"
+  },
+  "PHerc0175B": {
+    "name": "Spanloom-1.0.0-PHerc0175B.zip",
+    "bytes": 3848409,
+    "sha256": "733b6baadd7ac75ddbdbc320a73c7926a2b373a22d6716cd3f7014671acfa796"
+  },
+  "PHerc0191": {
+    "name": "Spanloom-1.0.0-PHerc0191.zip",
+    "bytes": 7448224,
+    "sha256": "877d617039b08d9911b21eaafde3b1c030af824089180620281eb1ceee631d6b"
+  },
+  "PHerc0211": {
+    "name": "Spanloom-1.0.0-PHerc0211.zip",
+    "bytes": 71699460,
+    "sha256": "0a791fd57b8b27c41b607e3ab4f333c16f667e213270ce1db568e063f363b28d"
+  },
+  "PHerc0257": {
+    "name": "Spanloom-1.0.0-PHerc0257.zip",
+    "bytes": 6749528,
+    "sha256": "c519ef926e77568d1f069dccabf33f3fe3d764ebed75ad6cb09983103cfae927"
+  },
+  "PHerc0268": {
+    "name": "Spanloom-1.0.0-PHerc0268.zip",
+    "bytes": 3829916,
+    "sha256": "62f1f2fcbe152007b904fc6cd5f0b2262196eca5b3c55237cc66c6a885076bb3"
+  },
+  "PHerc0306B": {
+    "name": "Spanloom-1.0.0-PHerc0306B.zip",
+    "bytes": 42480529,
+    "sha256": "9bb7bf989a7000498202e74d30d459fbf47baaad29fc056f045c99bf0d750dee"
+  },
+  "PHerc0332": {
+    "name": "Spanloom-1.0.0-PHerc0332.zip",
+    "bytes": 2521929,
+    "sha256": "d9b7707c0479ce7c62fa1eb95c0b9dd0b18e89897e7aa0979bdac15d61ee6864"
+  },
+  "PHerc0343": {
+    "name": "Spanloom-1.0.0-PHerc0343.zip",
+    "bytes": 15045010,
+    "sha256": "0e3b11057e6ff92c04f7813770111bf9f5249eb205a52025bb9ef8c1b1b67f49"
+  },
+  "PHerc0358": {
+    "name": "Spanloom-1.0.0-PHerc0358.zip",
+    "bytes": 3230568,
+    "sha256": "fb265fe3979c8439bce6d5ad98f70f4c2ef4b32974455fd3ef1a150a3a8cdbf5"
+  },
+  "PHerc0483A": {
+    "name": "Spanloom-1.0.0-PHerc0483A.zip",
+    "bytes": 37805118,
+    "sha256": "7b81637830ac13b73f2f5f1217c80ad91da0aa8c72a5f17f1128fb1556a7611d"
+  },
+  "PHerc0483B": {
+    "name": "Spanloom-1.0.0-PHerc0483B.zip",
+    "bytes": 6708752,
+    "sha256": "cdbf179aef131b93ec13f8e530a71a895a7bb9b8a5d190fad6a4885a27621c90"
+  },
+  "PHerc0490A": {
+    "name": "Spanloom-1.0.0-PHerc0490A.zip",
+    "bytes": 8140607,
+    "sha256": "fefcedb06786d7ea881ba74f852dd3535bc06e877beeecf02db1a30438092c24"
+  },
+  "PHerc0490B": {
+    "name": "Spanloom-1.0.0-PHerc0490B.zip",
+    "bytes": 879474,
+    "sha256": "12167138e734c0b1025d48689af5c2b0a50bb312ea4804418256a8bce6c95a88"
+  },
+  "PHerc0800": {
+    "name": "Spanloom-1.0.0-PHerc0800.zip",
+    "bytes": 167620073,
+    "sha256": "f4bf88385c5d24da890a0e806d5dc623091e1dfaebba9e613adee86dc089e8cd"
+  },
+  "PHerc0813": {
+    "name": "Spanloom-1.0.0-PHerc0813.zip",
+    "bytes": 2558057,
+    "sha256": "855d0b47b8e804997d388f213486ce26c7cd79bd483320a277bcce6f09f59082"
+  },
+  "PHerc0814": {
+    "name": "Spanloom-1.0.0-PHerc0814.zip",
+    "bytes": 15601282,
+    "sha256": "ae84381aa15ef2a81f3f96b609835341fa62b2b3af1959cc6ab8d3d5b9c842ca"
+  },
+  "PHerc0826": {
+    "name": "Spanloom-1.0.0-PHerc0826.zip",
+    "bytes": 951196,
+    "sha256": "492072a8c9d018039e4e829445776b578aeec06316dbcc3fde351b3af8e16f5e"
+  },
+  "PHerc0841": {
+    "name": "Spanloom-1.0.0-PHerc0841.zip",
+    "bytes": 15553627,
+    "sha256": "5cf60c79b2dfd2593437c89233c847c0f082af3f3a566fb2c55eb871c27f96d0"
+  },
+  "PHerc0846A": {
+    "name": "Spanloom-1.0.0-PHerc0846A.zip",
+    "bytes": 2587512,
+    "sha256": "f529fd1bced8e5d8adaabb2a7ecc59eb9b51389bd772c90e8c5eca50c446d662"
+  },
+  "PHerc0846B": {
+    "name": "Spanloom-1.0.0-PHerc0846B.zip",
+    "bytes": 4406156,
+    "sha256": "1a4777fbf2982db185e86fc5ec55cb91e99ed2b9481bc45e6af817ac27c41df2"
+  },
+  "PHerc1203": {
+    "name": "Spanloom-1.0.0-PHerc1203.zip",
+    "bytes": 10958639,
+    "sha256": "98fc617d027c4d2b528d8b3bb31e1a9612e9166acee078460c494abbe89b0894"
+  },
+  "PHerc1218": {
+    "name": "Spanloom-1.0.0-PHerc1218.zip",
+    "bytes": 13983523,
+    "sha256": "f3f0a83a0dc7dc61ab9390021bb39d6b4c2b36d4d17075d872ee5b42b785385a"
+  },
+  "PHerc1299": {
+    "name": "Spanloom-1.0.0-PHerc1299.zip",
+    "bytes": 4287273,
+    "sha256": "96478074156e53fe36c8f30dcb6434e1114e1d82fc0ccab55cb7cb97c6b46581"
+  },
+  "PHerc1447": {
+    "name": "Spanloom-1.0.0-PHerc1447.zip",
+    "bytes": 111829628,
+    "sha256": "fb988e3fca1c2d87fe9a74dab20bc0439548d42c729b1e29ed7854117006a1f3"
+  },
+  "PHerc1451": {
+    "name": "Spanloom-1.0.0-PHerc1451.zip",
+    "bytes": 4024347,
+    "sha256": "1e45015b0284449df7af8074acc3a4de121bf8830c76057ff5a16319035454ff"
+  },
+  "PHerc1545": {
+    "name": "Spanloom-1.0.0-PHerc1545.zip",
+    "bytes": 10065517,
+    "sha256": "c6e92f3cc91306580ec6f520067990d465700a33bb9f919d010fded2844b91c4"
+  },
+  "PHerc1667": {
+    "name": "Spanloom-1.0.0-PHerc1667.zip",
+    "bytes": 493244,
+    "sha256": "0534a77975751d9993b11952e58e0902819332f5911514f217e3981d23178078"
+  },
+  "PHerc1756p": {
+    "name": "Spanloom-1.0.0-PHerc1756p.zip",
+    "bytes": 2877264,
+    "sha256": "0d374168798cfb2982a63b8e17861131515c6445268e59cd346dc911b9af6573"
+  },
+  "PHercMAN5": {
+    "name": "Spanloom-1.0.0-PHercMAN5.zip",
+    "bytes": 3762206,
+    "sha256": "8b72e22850493612f26db461498b9c99f026f47ccf4c5437a6588852b6d5da01"
+  },
+  "PHercMANB": {
+    "name": "Spanloom-1.0.0-PHercMANB.zip",
+    "bytes": 190963370,
+    "sha256": "ec636709ea71e2c78fc157b6342b174a913a94ddc2bd07d1737bc965715aabd0"
+  },
+  "PHercParis3": {
+    "name": "Spanloom-1.0.0-PHercParis3.zip",
+    "bytes": 79953777,
+    "sha256": "a6e44b6757f6f71246361f012566a9c605976b9d94dea57aa933f4edb8e037fe"
+  },
+  "PHercParis4": {
+    "name": "Spanloom-1.0.0-PHercParis4.zip",
+    "bytes": 30657052,
+    "sha256": "8dcc2cd73a3840e5b54a5159ecdb3dbf43905c069471152ab751374dc59b546f"
+  },
+  "all": {
+    "name": "Spanloom-1.0.0.zip",
+    "bytes": 977510437,
+    "sha256": "e24947c868b0cce7172f5120f51cdcba205895cd6a66f1c2224f670cd0266439"
+  }
+}

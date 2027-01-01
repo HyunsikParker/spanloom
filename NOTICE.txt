@@ -1,0 +1,15 @@
+Spanloom 1.0.0
+Scan coordinates for the large fiber labels in ATLAS-30K
+
+Each row follows one continuous run of an estimated fiber. Overlapping patches can cover the same material twice. Read the scan URL, pyramid level and pitch from the row. Convert the origin and offsets to float64 before adding them.
+
+Source: Qualzz20, ATLAS-30K (MIT), surface tables at revision b1761069bea4b9aa3fe8f788c8417e5dd18b7fed.
+https://huggingface.co/datasets/Qualzz20/ATLAS-30K/tree/b1761069bea4b9aa3fe8f788c8417e5dd18b7fed
+
+Scan credit: Giorgio Angelotti et al., Vesuvius Challenge: CT Scans of Herculaneum Papyri.
+https://scrollprize.org/data
+
+HyunsikParker licenses the transformed labels under MIT. Keep LICENSE and ATLAS-LICENSE.txt with the data. The CT volumes are separate and have their own terms.
+
+OpenAI Codex designed, built and tested Spanloom, ran the conversion and wrote the documentation under the entrant’s direction.
+https://github.com/HyunsikParker/spanloom/tree/v1.0.0

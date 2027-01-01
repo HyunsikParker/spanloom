@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Follow a trace from a flat map to a scan. Explore estimated fiber labels from ATLAS-30K on 36 Herculaneum papyri."
+    />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#f8f6ee" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Papyrus fibers in three dimensions | Spanloom</title>
+    <link rel="icon" type="image/svg+xml" href="./mark.svg" />
+    <link rel="canonical" href="https://hyunsikparker.github.io/spanloom/" />
+    <link rel="stylesheet" href="./site.css" />
+    <script src="./catalog.js" defer></script>
+    <script src="./viewer.js" defer></script>
+  </head>
+  <body class="no-js" id="top">
+    <a class="skip" href="#viewer">Skip to the trace viewer</a>
+    <header>
+      <div class="wrap header">
+        <a href="./" class="brand" aria-label="Spanloom home"
+          ><img src="mark.svg" alt="" width="33" height="33" />Spanloom</a
+        >
+        <nav aria-label="Main navigation">
+          <a href="#viewer">Trace viewer</a>
+          <a href="#method">Method</a>
+          <a href="#library">Downloads</a>
+          <a href="https://github.com/HyunsikParker/spanloom"
+            >Source code <span aria-hidden="true">↗</span></a
+          >
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="wrap intro" id="viewer" aria-labelledby="headline">
+        <div class="opening">
+          <div>
+            <p class="kicker"><i></i>Herculaneum papyri</p>
+            <h1 id="headline">Follow a fiber into the scan.</h1>
+            <p class="lead">
+              ATLAS-30K marks large fibers on flattened patches of papyrus. Spanloom follows
+              each mark across the folds of the sheet. Where the trace breaks, the line stops.
+            </p>
+          </div>
+          <div class="action-area live">
+            <a class="action" id="get-example" href="points/PHerc0332.zip" download
+              >Download this patch <span aria-hidden="true">↓</span></a
+            >
+            <p id="sample-size" class="small"></p>
+            <a href="#library" class="textlink"
+              >Browse all 36 scrolls <span aria-hidden="true">↘</span></a
+            >
+          </div>
+        </div>
+        <figure class="viewer live" aria-labelledby="plate-desc" aria-busy="true">
+          <div class="plate">
+            <div class="plate-head">
+              <div class="selector">
+                <button id="prev" class="arrow" type="button" aria-label="Previous scroll">
+                  ‹
+                </button>
+                <label>
+                  <span class="sr">Select a scroll</span>
+                  <select id="specimen"></select>
+                  <span class="chevron" aria-hidden="true"></span>
+                </label>
+                <button id="next" class="arrow" type="button" aria-label="Next scroll">
+                  ›
+                </button>
+              </div>
+              <div class="switch" role="group" aria-label="Projection">
+                <button type="button" data-mode="flat">Flat map</button>
+                <button type="button" data-mode="scan" aria-pressed="true">Scan</button>
+                <button type="button" data-mode="edge">Edge</button>
+              </div>
+            </div>
+            <div id="stage">
+              <svg
+                id="spatial"
+                role="img"
+                aria-labelledby="plate-title plate-desc"
+                focusable="false"
+              ></svg>
+              <p id="status" role="status">Loading the selected patch…</p>
+              <button id="retry" type="button" hidden>Retry</button>
+            </div>
+            <div class="key">
+              <span><b class="line"></b>Fiber traces</span>
+              <span><b class="ring"></b>Selected step</span>
+              <span><b class="grid"></b>Surface grid</span>
+            </div>
+          </div>
+          <figcaption>
+            <span id="patch" class="code"></span>
+            <span id="resolution"></span>
+            <span class="sr" id="plate-desc" aria-live="polite"></span>
+          </figcaption>
+        </figure>
+        <div class="fallback">
+          <img src="comparison.svg" alt="Distance profile from the chosen step" />
+          <p>
+            The interactive viewer needs JavaScript. The example and data links below still
+            work.
+          </p>
+          <a href="points/PHerc0332.zip" download>PHerc0332 · Download this patch ↓</a>
+        </div>
+      </section>
+      <div class="wrap spread live" id="step">
+        <div class="annotation">
+          <p class="kicker" id="step-id"></p>
+          <h2>How far does a straight line stray?</h2>
+          <p id="explanation"></p>
+          <div role="group" class="step-btns" aria-label="Select a step on this patch">
+            <button type="button" data-rank="0">Lower</button>
+            <button type="button" data-rank="1" aria-pressed="true">Median</button>
+            <button type="button" data-rank="2">Upper</button>
+          </div>
+        </div>
+        <div class="graph">
+          <div class="readout">
+            <span>Distance from the straight line</span>
+            <strong id="read-value" aria-live="off"></strong>
+          </div>
+          <svg id="profile" role="img" aria-label="Distance profile from the chosen step"></svg>
+          <div class="scrub">
+            <input
+              type="range"
+              min="0"
+              max="100"
+              step="1"
+              value="50"
+              id="probe"
+              aria-label="Position along this step"
+            />
+            <button type="button" id="reset">Go to midpoint</button>
+          </div>
+          <p class="small">
+            Read from left to right along the flat mark. The height of the curve shows how far
+            the two paths diverge in the scan.
+          </p>
+        </div>
+        <details class="view-note">
+          <summary>Sampled steps</summary>
+          <p>
+            Of the 10 test patches on each scroll, the viewer shows the one with the lower
+            median straight-line error. Choose among steps near the lower quartile, median and
+            upper quartile of that patch’s midpoint errors. The grid sketches the surface.
+            Stroke thickness here does not represent fiber width.
+          </p>
+        </details>
+      </div>
+      <section class="evidence" id="method" aria-labelledby="study">
+        <div class="wrap">
+          <p class="kicker"><i></i>Across 360 patches</p>
+          <div class="reading">
+            <div>
+              <h2 id="study">How closely do the coordinates follow the surface?</h2>
+              <p>
+                The test compared 11,509 midpoints with a separate calculation on the original
+                triangles. On every scroll, the saved coordinates had lower root mean square
+                error than either shortcut.
+              </p>
+              <p class="small">
+                This test measures how closely the file follows the original geometry. Whether
+                the estimated marks match real fibers is a separate question.
+              </p>
+            </div>
+            <div>
+              <table class="results">
+                <thead>
+                  <tr>
+                    <th scope="col">How the point was found</th>
+                    <th scope="col">RMS error, voxels</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Nearest vertex on the flat map</th>
+                    <td>0.862821</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Straight line between exact endpoints</th>
+                    <td>0.169537</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Spanloom file</th>
+                    <td>0.000006</td>
+                  </tr>
+                </tbody>
+              </table>
+              <a
+                class="textlink"
+                href="https://github.com/HyunsikParker/spanloom/blob/main/METHOD.md#geometry"
+                >Reproduce the checks ↗</a
+              >
+            </div>
+          </div>
+          <div class="reading application">
+            <h3>Where the traces add coverage</h3>
+            <div>
+              <p>
+                On PHercParis4, 216 of 9,823 half-millimeter sections stayed at least 0.5 mm
+                from both the published evaluation lines and the winding model’s crossing
+                points. They lie on 32 patches. The count includes only sections with all 11
+                samples inside the model’s height range.
+              </p>
+              <p>
+                You can export candidates for inspection as point collections. Other annotations
+                may cover the same places.
+              </p>
+              <a
+                class="textlink"
+                href="https://github.com/HyunsikParker/spanloom/blob/main/METHOD.md#coverage"
+                >See the comparison ↗</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="wrap inventory" id="library" aria-labelledby="download-title">
+        <div class="figures">
+          <span><b>101,264</b>Estimated fibers</span>
+          <span><b>115,450</b>Continuous runs</span>
+          <span><b>36</b>Scrolls</span>
+        </div>
+        <div class="download-head">
+          <div>
+            <h2 id="download-title">Download the library</h2>
+            <p>
+              Each scroll ZIP has one Parquet file with scan coordinates, links back to the
+              original marks and width measurements. The full download adds a catalog and an
+              index of every patch. A run ends at a gap, an overlap or a break between recorded
+              spans. One row in the Parquet file holds one run.
+            </p>
+          </div>
+          <div class="download-actions">
+            <a
+              class="action"
+              id="whole"
+              href="https://github.com/HyunsikParker/spanloom/releases/download/v1.0.0/Spanloom-1.0.0.zip"
+              >Get all 36 scrolls <span aria-hidden="true">↓</span></a
+            >
+            <div>
+              <span class="small">978 MB ZIP</span> ·
+              <a
+                href="https://github.com/HyunsikParker/spanloom/blob/main/SHA256SUMS"
+                class="small"
+                >SHA-256 checksums</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="shelf live">
+          <label for="query">Filter by scroll ID</label>
+          <input
+            type="search"
+            id="query"
+            placeholder="e.g. 0332"
+            autocomplete="off"
+            maxlength="60"
+          />
+          <span id="match" class="small" role="status"></span>
+        </div>
+        <table id="specimens" class="live" aria-labelledby="download-title">
+          <thead>
+            <tr>
+              <th scope="col">Scroll</th>
+              <th scope="col" class="wide">Patches</th>
+              <th scope="col" class="wide">Estimated fibers</th>
+              <th scope="col" class="wide">Continuous runs</th>
+              <th scope="col">Parquet ZIP</th>
+              <th scope="col">Points ZIP</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+        <div class="live">
+          <p id="not-found" hidden>No matching scroll. Try a few digits from the ID.</p>
+          <button
+            type="button"
+            id="show-all"
+            aria-expanded="false"
+            aria-controls="specimens"
+          ></button>
+        </div>
+        <p class="instruction">
+          Each points ZIP contains the patch shown for that scroll. Bind the points to the
+          matching volume before fitting. Two collections can belong to the same turn.
+          <a href="https://github.com/HyunsikParker/spanloom#point-collections"
+            >Using point collections ↗</a
+          >
+        </p>
+        <div class="fallback">
+          <a href="https://github.com/HyunsikParker/spanloom/releases/tag/v1.0.0"
+            >Release files ↗</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap foot">
+        <div>
+          <strong>Spanloom</strong>
+          <p class="small">Version 1.0.0</p>
+        </div>
+        <div class="small">
+          <h3>Sources and license</h3>
+          <p>
+            Fiber estimates and meshes: Qualzz20, ATLAS-30K. Scans: Giorgio Angelotti et al.,
+            Vesuvius Challenge. Overlapping patches can show the same material twice. The code
+            and converted labels use the MIT license. The scans have separate terms.
+            <a href="https://github.com/HyunsikParker/spanloom/blob/main/SOURCES.md"
+              >Source notes ↗</a
+            >
+          </p>
+          <p>
+            OpenAI Codex designed and tested Spanloom, wrote the code and text, and ran the
+            measurements under the entrant’s direction.
+          </p>
+        </div>
+        <a href="#top" class="textlink">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
